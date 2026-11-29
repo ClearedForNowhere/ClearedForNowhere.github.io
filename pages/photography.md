@@ -41,7 +41,7 @@ published: true
     </h2>
 
     <a href="{{ site.github.url }}/myeveryday">
-      <img src="{{ site.github.url }}/assets/img/SPOTTING_AND_AIRSHOWS_PAGE/COVER/1.jpg" alt="SPOTTING AND AIRSHOWS">
+      <img src="{{ site.github.url }}/assets/img/MY_EVERYDAY_PAGE/COVER/1.jpg" alt="MY EVERYDAY">
     </a>
   </article>
   
@@ -49,7 +49,7 @@ published: true
 
     {% unless post.tags contains "MKFAS" %}
       {% unless post.tags contains "SA" %}
-
+        {% unless post.tags contains "SA" %}
         <article>
           <h2>
             <a href="{{ site.github.url }}{{ post.url }}">
@@ -67,8 +67,8 @@ published: true
             </a>
           {% endif %}
         </article>
-
-      {% endunless %}
+        {% endunless %}
+      {% endunless %}     
     {% endunless %}
 
   {% endfor %}
